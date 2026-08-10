@@ -1,0 +1,1 @@
+export default function Header({totalRequests}){return <header className="header"><div><h1>DevTools</h1><p>Simple developer utilities</p></div><div className="stats"><strong>{totalRequests}</strong><span>API requests</span></div></header>}

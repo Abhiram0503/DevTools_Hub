@@ -1,0 +1,1 @@
+export default function ResultPanel({result,error}){return <div className="result-card"><div className="result-header"><strong>Result</strong><button className="secondary" onClick={()=>result&&navigator.clipboard.writeText(result)} disabled={!result}>Copy</button></div>{error&&<div className="error">{error}</div>}<pre>{result||"Your result will appear here."}</pre></div>}
